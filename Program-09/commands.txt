@@ -1,0 +1,20 @@
+# Program 09 - Kubernetes Namespaces and Pods
+
+# Create namespaces
+kubectl apply -f namespaces.yaml
+
+# Create pods
+kubectl apply -f pods.yaml
+
+# Verify pods
+kubectl get pods -n dev
+kubectl get pods -n prod
+
+# Verify labels
+kubectl get pods -n dev -l app=frontend
+kubectl get pods -n prod -l app=backend
+
+# Cleanup
+kubectl delete pods --all -n dev
+kubectl delete pods --all -n prod
+kubectl delete namespaces dev prod
