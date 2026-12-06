@@ -1,0 +1,28 @@
+Program 10: Demonstrate Kubernetes Dashboard and CLI for Cluster Monitoring
+
+1. Start Minikube:
+minikube start --cpus=2 --memory=4096
+
+2. Enable Kubernetes Dashboard:
+minikube addons enable dashboard
+
+3. Apply the Deployment and Service YAML files:
+kubectl apply -f deployment.yaml
+kubectl apply -f service.yaml
+
+4. Monitor Kubernetes cluster using kubectl:
+kubectl get nodes
+kubectl get services
+kubectl get pods
+kubectl logs deployment/nginx-deployment
+kubectl describe pods
+
+5. Access the Nginx application:
+minikube service nginx-service
+
+6. Open Kubernetes Dashboard:
+minikube dashboard
+
+7. Clean up the resources:
+kubectl delete -f service.yaml
+kubectl delete -f deployment.yaml
