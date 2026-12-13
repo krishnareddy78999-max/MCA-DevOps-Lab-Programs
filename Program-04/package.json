@@ -1,0 +1,9 @@
+{
+  "name": "program-4",
+  "version": "1.0.0",
+  "description": "Integrate Git with Docker for Source-Controlled Application Builds",
+  "main": "index.js",
+  "dependencies": {
+    "express": "^4.18.2"
+  }
+}

@@ -1,0 +1,30 @@
+# Create project directory
+mkdir Program-04
+cd Program-04
+
+# Initialize Git repository (already initialized in parent repository)
+# npm init -y
+# npm install express
+
+# Build Docker image
+docker build -t program-4 .
+
+# Run Docker container
+docker run -d -p 3000:3000 --name git-docker-app program-4
+
+# Check running container
+docker ps
+
+# Access application
+http://localhost:3000
+
+# Stop container
+docker stop git-docker-app
+
+# Remove container
+docker rm git-docker-app
+
+# Git commands (execute from repository root)
+git add Program-04/
+git commit -m "Add Program 04 Git and Docker integration"
+git push origin main
