@@ -1,0 +1,26 @@
+# Build Docker Image
+docker build -t program-1 .
+
+# List Docker Images
+docker images
+
+# Run Docker Container
+docker run -d -p 5000:5000 --name flask-container program-1
+
+# Check Running Containers
+docker ps
+
+# Test Application
+http://localhost:5000
+
+# Stop Container
+docker container stop flask-container
+
+# Remove Container
+docker container rm flask-container
+
+# List All Containers
+docker container ls -a
+
+# Remove Docker Image
+docker image rm program-1
