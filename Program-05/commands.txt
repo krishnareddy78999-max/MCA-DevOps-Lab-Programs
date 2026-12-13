@@ -1,0 +1,24 @@
+# Check Docker versions
+docker --version
+docker compose version
+
+# Build and run Jenkins
+docker compose up --build -d
+
+# Check running containers
+docker ps
+
+# View Jenkins logs
+docker compose logs
+
+# Access Jenkins
+http://localhost:8080
+
+# List Docker images
+docker images
+
+# Delete Jenkins image
+docker image rm program5-jenkins:latest
+
+# Stop Jenkins
+docker compose down
