@@ -1,0 +1,38 @@
+# Step 1: Start Minikube
+minikube start
+
+# Step 2: Check Minikube status
+minikube status
+
+# Step 3: Check Kubernetes nodes
+kubectl get nodes
+
+# Step 4: Check Minikube cluster information
+kubectl cluster-info
+
+# Step 5: Apply deployment
+kubectl apply -f nginx-deployment.yaml
+
+# Step 6: Check deployments
+kubectl get deployments
+
+# Step 7: Check pods
+kubectl get pods
+
+# Step 8: Expose deployment as a NodePort service
+kubectl expose deployment nginx-deployment --type=NodePort --port=80
+
+# Step 9: Check service
+kubectl get services
+
+# Step 10: Access web application
+minikube service nginx-deployment
+
+# Step 11: Cleanup pods
+kubectl delete pods --all
+
+# Step 12: Delete services
+kubectl delete svc --all
+
+# Step 13: Delete deployments
+kubectl delete deployments --all
