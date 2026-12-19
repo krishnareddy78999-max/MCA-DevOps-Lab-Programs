@@ -1,0 +1,23 @@
+# Program-02: Multi-Stage Dockerfile
+
+# Build Docker image
+docker build -t program-2 .
+
+# List Docker images
+docker images
+
+# Run Docker container
+docker run -it -p 3000:3000 program-2
+
+# Test application
+http://localhost:3000
+
+# Stop container
+docker container ls -a
+docker container stop <container-id>
+
+# Remove container
+docker container rm <container-id>
+
+# Remove Docker image
+docker image rm program-2
